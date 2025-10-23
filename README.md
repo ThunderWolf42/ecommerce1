@@ -15,7 +15,4 @@ This repository uses the recommended structure for a Soroban project:
 └── README.md
 ```
 
-- New Soroban contracts can be put in `contracts`, each in their own directory. There is already a `hello_world` contract in there to get you started.
-- If you initialized this project with any other example contracts via `--with-example`, those contracts will be in the `contracts` directory as well.
-- Contracts should have their own `Cargo.toml` files that rely on the top-level `Cargo.toml` workspace for their dependencies.
-- Frontend libraries can be added to the top-level directory as well. If you initialized this project with a frontend template via `--frontend-template` you will have those files already included.
+This project is a simple e-commerce platform built on the XX Blockchain, where users can browse products, add them to their cart, and proceed to checkout. The key feature is blockchain-based payment using the Stellar network, allowing users to complete transactions securely and transparently with digital assets. When users click “Checkout,” the system connects to the Stellar smart contract to process the payment and confirm the transaction. Currently, the main challenge lies in integrating the blockchain payment logic with the front-end interface, as connecting the web components with the Stellar network requires complex configuration and authentication steps. Once completed, the project will demonstrate a smooth and decentralized e-commerce flow using blockchain technology for real payments.
